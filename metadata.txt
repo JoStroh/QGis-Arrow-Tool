@@ -1,0 +1,6 @@
+[general]
+name=Arrow-Tool
+author= JoStroh
+qgisMinimumVersion=3.40
+version = 0.1
+repository=https://github.com/JoStroh/QGis-Arrow-Tool
