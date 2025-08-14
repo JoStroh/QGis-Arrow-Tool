@@ -1,6 +1,7 @@
 [general]
 name=Arrow-Tool
 author= JoStroh
-qgisMinimumVersion=3.40
+qgisMinimumVersion=3.22
 version = 0.1
 repository=https://github.com/JoStroh/QGis-Arrow-Tool
+description= A Tool to calculate the shortest Line as arrow between two features
